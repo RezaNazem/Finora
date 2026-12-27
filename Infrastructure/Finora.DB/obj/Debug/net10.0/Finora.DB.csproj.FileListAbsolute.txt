@@ -1,0 +1,16 @@
+D:\source\.net\Finora\Infrastructure\Finora.DB\bin\Debug\net10.0\Finora.DB.deps.json
+D:\source\.net\Finora\Infrastructure\Finora.DB\bin\Debug\net10.0\Finora.DB.dll
+D:\source\.net\Finora\Infrastructure\Finora.DB\bin\Debug\net10.0\Finora.DB.pdb
+D:\source\.net\Finora\Infrastructure\Finora.DB\bin\Debug\net10.0\Finora.Domain.dll
+D:\source\.net\Finora\Infrastructure\Finora.DB\bin\Debug\net10.0\Finora.Domain.pdb
+D:\source\.net\Finora\Infrastructure\Finora.DB\obj\Debug\net10.0\Finora.DB.csproj.AssemblyReference.cache
+D:\source\.net\Finora\Infrastructure\Finora.DB\obj\Debug\net10.0\Finora.DB.GeneratedMSBuildEditorConfig.editorconfig
+D:\source\.net\Finora\Infrastructure\Finora.DB\obj\Debug\net10.0\Finora.DB.AssemblyInfoInputs.cache
+D:\source\.net\Finora\Infrastructure\Finora.DB\obj\Debug\net10.0\Finora.DB.AssemblyInfo.cs
+D:\source\.net\Finora\Infrastructure\Finora.DB\obj\Debug\net10.0\Finora.DB.csproj.CoreCompileInputs.cache
+D:\source\.net\Finora\Infrastructure\Finora.DB\obj\Debug\net10.0\Finora.DB.sourcelink.json
+D:\source\.net\Finora\Infrastructure\Finora.DB\obj\Debug\net10.0\Finora.DB.csproj.Up2Date
+D:\source\.net\Finora\Infrastructure\Finora.DB\obj\Debug\net10.0\Finora.DB.dll
+D:\source\.net\Finora\Infrastructure\Finora.DB\obj\Debug\net10.0\refint\Finora.DB.dll
+D:\source\.net\Finora\Infrastructure\Finora.DB\obj\Debug\net10.0\Finora.DB.pdb
+D:\source\.net\Finora\Infrastructure\Finora.DB\obj\Debug\net10.0\ref\Finora.DB.dll

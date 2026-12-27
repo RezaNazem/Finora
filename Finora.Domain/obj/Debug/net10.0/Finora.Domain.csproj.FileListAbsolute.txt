@@ -1,0 +1,14 @@
+D:\source\.net\Finora\Finora.Domain\obj\Debug\net10.0\Finora.Domain.ProjectName.Exceptions.DomainErrorResource.resources
+D:\source\.net\Finora\Finora.Domain\obj\Debug\net10.0\Finora.Domain.csproj.GenerateResource.cache
+D:\source\.net\Finora\Finora.Domain\obj\Debug\net10.0\Finora.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\source\.net\Finora\Finora.Domain\obj\Debug\net10.0\Finora.Domain.AssemblyInfoInputs.cache
+D:\source\.net\Finora\Finora.Domain\obj\Debug\net10.0\Finora.Domain.AssemblyInfo.cs
+D:\source\.net\Finora\Finora.Domain\obj\Debug\net10.0\Finora.Domain.csproj.CoreCompileInputs.cache
+D:\source\.net\Finora\Finora.Domain\obj\Debug\net10.0\Finora.Domain.sourcelink.json
+D:\source\.net\Finora\Finora.Domain\bin\Debug\net10.0\Finora.Domain.deps.json
+D:\source\.net\Finora\Finora.Domain\bin\Debug\net10.0\Finora.Domain.dll
+D:\source\.net\Finora\Finora.Domain\bin\Debug\net10.0\Finora.Domain.pdb
+D:\source\.net\Finora\Finora.Domain\obj\Debug\net10.0\Finora.Domain.dll
+D:\source\.net\Finora\Finora.Domain\obj\Debug\net10.0\refint\Finora.Domain.dll
+D:\source\.net\Finora\Finora.Domain\obj\Debug\net10.0\Finora.Domain.pdb
+D:\source\.net\Finora\Finora.Domain\obj\Debug\net10.0\ref\Finora.Domain.dll
