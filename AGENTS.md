@@ -2,6 +2,21 @@
 
 Guidelines for working in this project:
 
+## Start New Task
+
+1. Get the issue number from the user.
+2. Read the issue details from `https://github.com/RezaNazem/Finora`.
+3. Check the issue label.
+   - If the label is not `patch`, `minor`, or `major`, stop and tell the user the label is invalid.
+4. Create a new branch named `b<issueNumber>`.
+5. When the work is complete, ask the user for confirmation before committing.
+6. After the user confirms, create the commit message based on the issue label:
+   - `major` → `fix @<issueNumber>`
+   - `minor` → `feat @<issueNumber>`
+   - `patch` → `feat! @<issueNumber>`
+   
+## project structure 
+
 - Follow the existing layered structure:
   - `Finora.Domain` for core domain concepts, value objects, use cases, and domain exceptions.
   - `Finora.Application` for application services, DTOs, ports, and business orchestration.
